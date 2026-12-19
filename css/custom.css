@@ -1,0 +1,46 @@
+:root { --accent: #146a8c; --nav: #102f49; --ink: #162e42; --paper: #f5f9fc; }
+body { color: #344d60; background: #fff; font-family: "Muli", system-ui, sans-serif; font-size: 1rem; }
+#sideNav.bg-primary { background-color: var(--nav) !important; }
+#sideNav .nav-link { color: #c5d7e6; letter-spacing: .04em; }
+#sideNav .nav-link:hover, #sideNav .nav-link.active { color: #fff; }
+#sideNav .img-profile { border: .35rem solid #6eb6cf; }
+h1, h2, h3 { color: var(--ink); font-family: "Saira Extra Condensed", "Arial Narrow", sans-serif; text-transform: none; }
+h1 { font-size: clamp(3.5rem, 8vw, 6.5rem); line-height: 1; letter-spacing: -.035em; }
+h2 { font-size: clamp(2.3rem, 5vw, 3.5rem); }
+.text-primary { color: var(--accent) !important; }
+.subheading { color: var(--accent); font-size: 1.35rem; font-weight: 700; text-transform: none; }
+.eyebrow { color: #4b7086; font-weight: 800; font-size: .85rem; text-transform: uppercase; letter-spacing: .13em; margin: 0 0 .6rem; }
+.portfolio-intro { font-size: 1.08rem; line-height: 1.85; max-width: 68ch; }
+.resume-section { min-height: 0 !important; padding-top: 4.5rem !important; padding-bottom: 4.5rem !important; }
+#about { min-height: 95vh !important; }
+#education, #projects { background: var(--paper); }
+.portfolio-card { background-color: #fff; color: #263f52; border: 1px solid #d3e3ec; border-left: 5px solid #146a8c; border-radius: 1rem; padding: 1.25rem; margin-bottom: 0; box-shadow: 0 7px 24px #12334b0b; overflow: hidden; }
+.portfolio-card h3 { color: #145674; font-family: "Muli", system-ui, sans-serif; font-size: 1.25rem; font-weight: 800; }
+.portfolio-card p { margin-bottom: 0; line-height: 1.7; }
+.portfolio-photo { width: 100%; display: block; border-radius: .55rem; margin-bottom: 1.15rem; }
+.goal-card { margin-top: 2rem; max-width: 35rem; background: #eef6fa; }
+.portfolio-button { display: inline-block; background: var(--accent); border: 2px solid var(--accent); color: #fff; padding: .7rem 1rem; border-radius: .45rem; font-weight: 700; text-decoration: none; cursor: pointer; }
+.portfolio-button:hover { background: #0b4b64; border-color: #0b4b64; color: #fff; }
+.portfolio-link { color: #0b5270; font-weight: 800; text-decoration: underline; text-underline-offset: .35em; }
+.portfolio-link:hover, footer a:hover { color: #08364b; }
+.section-note { color: #4b6476; }
+.skill-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; }
+.skill-list > div { border-bottom: 1px solid #d5e4ec; padding: .8rem 0; }
+.skill-list h3 { font-family: "Muli", system-ui, sans-serif; font-size: 1.15rem; color: #145674; text-transform: none; }
+.skill-list p { margin: 0; line-height: 1.6; }
+.mobile-mark { width: 80px; border-radius: 50%; margin-bottom: 1.2rem; }
+footer { margin-top: 3.5rem; border-top: 1px solid #d5e4ec; padding-top: 1.25rem; font-size: .875rem; color: #4b6476; }
+footer a { color: #0b5270; }
+:focus-visible { outline: 3px solid #e9a23b; outline-offset: 4px; }
+.skip-link { position: fixed; top: -100px; left: 1rem; z-index: 2000; padding: .8rem; background: white; color: #103a59; }
+.skip-link:focus { top: 1rem; }
+[hidden] { display: none !important; }
+@media (max-width: 767.98px) {
+  .resume-section { padding: 3rem 1.25rem !important; }
+  #about { min-height: auto !important; }
+  .skill-list { grid-template-columns: 1fr; gap: .5rem; }
+  h1 { overflow-wrap: anywhere; font-size: clamp(3.25rem, 12vw, 4.5rem); }
+}
+@media (min-width: 992px) {
+  .resume-section { padding-left: 4.5rem !important; padding-right: 3.5rem !important; }
+}
